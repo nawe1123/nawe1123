@@ -13,7 +13,7 @@ Physics and Data Science student at the University of Buenos Aires (UBA) and YPF
 
 ## Projects
 
-### Customer Repurchase *(private repository)*
+### [Customer Repurchase](https://github.com/nawe1123/customer-repurchase)
 Estimates which B2B customers will buy again in the next 90 days. Features use only past information, validation is time-based, and every result is compared with a simple recency rule. On synthetic data, 80% of the top-scored 10% buy again, against 67% with the simple rule. Includes an API, a web app, tests and CI.
 
 `Python` `scikit-learn` `FastAPI` `Streamlit` `Docker`
