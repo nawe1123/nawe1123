@@ -18,6 +18,16 @@ Estimates which B2B customers will buy again in the next 90 days. Features use o
 
 `Python` `scikit-learn` `FastAPI` `Streamlit` `Docker`
 
+### [Customer Entity Resolution](https://github.com/nawe1123/customer-entity-resolution)
+Decides which records from three business systems are the same customer, when merging two different customers costs more than leaving one split. Rules against models, with precision-based thresholds, a review queue and domain rules. On synthetic data the model joins 46% of the links with 0.4 wrong merges per world, against 38% and 0 for the rules. On public fuel-station data from Argentina's Energy Secretariat (tax id hidden) it cuts wrong merges from 4.0 to 1.7 compared with the rule.
+
+`Python` `scikit-learn` `RapidFuzz`
+
+### [Odoo Picking Station](https://github.com/nawe1123/odoo-picking-station)
+Warehouse screen for Odoo deliveries, in daily use at a real warehouse. It prints picking sheets and writes every step back to Odoo through a whitelist that cannot validate, cancel or touch stock. It keeps working offline with a queue and updates remotely with signed versions that roll back on their own. Demo against an in-memory Odoo, 23 tests, CI.
+
+`Python` `Odoo` `SQLite` `Linux`
+
 ### [Monte Carlo Simulation of YPF Stock](https://github.com/nawe1123/simulacion-montecarlo-ypf)
 Geometric Brownian Motion fitted on 2022–2024 prices and checked against what happened next. Projecting the historical trend failed, and the notebook shows why. The daily 95% VaR held up over 500 trading days: 25 breaches, 25 expected.
 
